@@ -1,5 +1,5 @@
-# Day 3
+# Day 3: Foggy Forest
 
-I look at pairs of tree locations as possible corners of a square. From the line between each pair, I calculate the two perpendicular directions that could place the other two corners.
+I look at pairs of tree locations as possible corners of a square. From the row and column difference between each pair, I calculate both perpendicular vectors that could place the other two corners.
 
-When both of those locations contain trees, I record the square using its sorted corners. That keeps rotated squares in scope and prevents counting the same square more than once.
+When both locations contain trees, I record the square with its sorted corner coordinates in a set. That keeps rotated squares in scope and prevents duplicate counts.

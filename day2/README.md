@@ -1,5 +1,5 @@
-# Day 2
+# Day 2: Fulminating Farmland
 
-I treat the six colors as positions around a loop and count how many instructions remain for each color. At each step, I choose the available color that moves the robot furthest forward around the loop.
+I treat the six colors as positions around a loop and store the remaining instruction counts in an array. At each step, I check the six possible forward moves, wrapping positions with modulo arithmetic.
 
-I repeat that choice until every instruction is used, adding each move to the total distance. This lets me build the longest route while honoring the color counts from the input.
+I choose the available color that moves the robot furthest forward, repeating until every instruction is used and adding each move to the total distance.

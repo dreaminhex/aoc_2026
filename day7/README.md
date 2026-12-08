@@ -1,5 +1,5 @@
-# Day 7
+# Day 7: Lava Flows
 
-I read each location instruction as either a known coordinate, an offset from another location, or the midpoint between two locations. Some locations have several clues, so I keep all of them and repeatedly use known coordinates to work out other locations.
+I read each location instruction as either a known coordinate, an offset from another location, or the midpoint between two locations. I keep repeated clues as simultaneous equations and propagate known coordinates through them.
 
-For the first part, I find `SHOVEL`; for the second, I find `X`. I calculate each midpoint from its endpoints, and use the combined equations when clues depend on one another in a way that cannot be worked out one step at a time.
+For the first part, I find `SHOVEL`; for the second, I find `X`. When propagation stalls, I use Gaussian elimination on the linear equations and check whether the target is uniquely determined.
