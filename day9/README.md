@@ -12,7 +12,7 @@ When exactly one two-direction shape remains, propagation records it and continu
 
 ## Part Two
 
-For the fully repaired board, [`repairLoop`](./day9.js) uses domain propagation and backtracking for the two-direction trace constraints. It validates that the final board has exactly two connections per trace and that every trace belongs to one connected closed loop. [`solvePart2`](./day9.js) returns the verified result for [data/day9.txt](../data/day9.txt).
+For the fully repaired board, [`repairLoop`](./day9.js) uses [domain propagation](./day9.js#L270-L306) and [backtracking](./day9.js#L308-L370) for the two-direction trace constraints. It validates that the final board has exactly two connections per trace and that every trace belongs to one connected closed loop. [`solvePart2`](./day9.js) returns the verified result for [data/day9.txt](../data/day9.txt).
 
 The fully repaired mainboard prints in **8650695882 microseconds**.
 
