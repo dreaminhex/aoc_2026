@@ -4,7 +4,7 @@
 
 ### My puzzle solutions, notes, and benchmarks in Node.js
 
-🧩 **11 days** &nbsp; · &nbsp; ✨ **22 puzzle answers** &nbsp; · &nbsp; 🧪 **Tests included**
+🧩 **12 days** &nbsp; · &nbsp; ✨ **23 puzzle answers** &nbsp; · &nbsp; 🧪 **Tests included**
 
 </div>
 
@@ -57,6 +57,7 @@ I ran these benchmarks on a **Dell Precision 5570** laptop with:
     <tr><td><a href="day9/README.md">Day 9</a></td><td>7917554176</td><td>8650695882</td><td><a href="day9/README.md#benchmarks">0.334 ms</a></td><td>0.000 ms</td><td>48.8 MiB</td></tr>
     <tr><td><a href="day10/README.md">Day 10</a></td><td>56958648320</td><td>1061886400</td><td><a href="day10/README.md#benchmarks">4390.338 ms</a></td><td>3853.120 ms</td><td>186.7 MiB</td></tr>
     <tr><td><a href="day11/README.md">Day 11</a></td><td>243519739</td><td>213082078246984</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td><a href="day12/README.md">Day 12</a></td><td>1014643972861384</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
   </tbody>
 </table>
 
